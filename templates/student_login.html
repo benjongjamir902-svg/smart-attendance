@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Student Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Student Login</h1>
+
+<form action="/student-login" method="POST">
+
+<label>Email</label> <input type="email" name="email">
+<label>Password</label>
+
+<input type="password" id="password" name="password">
+
+<div style="margin-top:-10px; margin-bottom:15px;">
+    <input type="checkbox"
+           class="show-password-box"
+           onclick="togglePassword()"
+           style="width:auto; display:inline;">
+    <span>Show Password</span>
+</div>
+
+
+<button type="submit">
+Login
+</button>
+
+<br><br>
+
+<p>Don't have an account?</p>
+
+<a href="/student-register">
+    Register Here
+</a>
+
+</form>
+
+</div>
+
+<script>
+function togglePassword() {
+    var x = document.getElementById("password");
+
+    if (x.type === "password") {
+        x.type = "text";
+    } else {
+        x.type = "password";
+    }
+}
+</script>
+
+</body>
+</html>

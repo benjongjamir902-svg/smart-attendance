@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher Dashboard</title>
+</head>
+<body>
+
+<h1>Teacher Dashboard</h1>
+
+<h2>Welcome {{ session['teacher_name'] }}</h2>
+
+<h3>Students in Your Class</h3>
+
+<table border="1">
+
+<tr>
+    <th>Name</th>
+    <th>Roll No</th>
+    <th>Department</th>
+    <th>Semester</th>
+</tr>
+
+{% for student in students %}
+<tr>
+    <td>{{ student[1] }}</td>
+    <td>{{ student[2] }}</td>
+    <td>{{ student[3] }}</td>
+    <td>{{ student[4] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

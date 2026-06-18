@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video Verification</title>
+</head>
+<body>
+
+<h1>Video Verification</h1>
+
+<h3>Instructions</h3>
+
+<ul>
+    <li>Record a clear video of your face.</li>
+    <li>Look straight at the camera.</li>
+    <li>Slowly turn your face left and right.</li>
+    <li>Look up and down once.</li>
+    <li>Smile naturally for a few seconds.</li>
+    <li>Ensure your face is clearly visible.</li>
+    <li>Remove masks, sunglasses, or face coverings.</li>
+    <li>MP4 format only.</li>
+    <li>Maximum 20 MB.</li>
+
+
+
+</ul>
+
+<form action="/upload-video"
+      method="POST"
+      enctype="multipart/form-data">
+
+    <input type="text"
+           name="roll_no"
+           placeholder="Roll Number"
+           required>
+
+    <br><br>
+
+    <input type="file"
+           name="verification_video"
+           accept=".mp4"
+           required>
+
+
+    <br><br>
+<label>Upload Verification Video</label> <input type="file"
+    name="verification_video"
+    accept=".mp4,video/mp4"
+    required>
+
+
+    <button type="submit">Finish Registration</button>
+
+</form>
+
+</body>
+</html>

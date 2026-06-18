@@ -1,0 +1,93 @@
+<h1>Edit Profile</h1>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <label>Name:</label>
+    <input type="text" name="name" value="{{ student[1] }}" required><br><br>
+
+    <label>Roll No:</label>
+    <input type="text" name="roll_no" value="{{ student[2] }}" required><br><br>
+
+    <label>Department:</label>
+    <select name="department" required>
+        <option value="{{ student[3] }}">{{ student[3] }}</option>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="Mechanical">Mechanical</option>
+        <option value="Civil">Civil</option>
+    </select>
+    <br><br>
+
+    <label>Semester:</label>
+    <select name="semester" required>
+        <option value="{{ student[4] }}">{{ student[4] }}</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+    </select>
+    <br><br>
+
+    <label>Year:</label>
+    <select name="year" required>
+        <option value="{{ student[5] }}">{{ student[5] }}</option>
+        <option value="1st Year">1st Year</option>
+        <option value="2nd Year">2nd Year</option>
+        <option value="3rd Year">3rd Year</option>
+        <option value="4th Year">4th Year</option>
+    </select>
+    <br><br>
+
+    <label>Gender:</label>
+    <input type="text" name="gender" value="{{ student[6] }}" required><br><br>
+
+    <label>DOB:</label>
+    <input type="date" name="dob" value="{{ student[7] }}" required><br><br>
+
+    <label>Phone:</label>
+    <input type="text" name="phone" value="{{ student[8] }}" required><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email" value="{{ student[9] }}" required><br><br>
+
+    <label>Parent Name:</label>
+    <input type="text" name="parent_name" value="{{ student[11] }}" required><br><br>
+
+    <label>Parent Phone:</label>
+    <input type="text" name="parent_phone" value="{{ student[12] }}" required><br><br>
+
+    <label>Address:</label>
+    <textarea name="address" required>{{ student[13] }}</textarea><br><br>
+
+   <div style="border:2px solid #ff9800; padding:15px; background:#fff8e1; margin-bottom:20px; border-radius:10px;">
+    <h3>🎥 Verification Video Instructions</h3>
+
+    <ul>
+        <li>Record a clear video of your face.</li>
+        <li>Look straight at the camera.</li>
+        <li>Slowly turn your face left and right.</li>
+        <li>Look up and down once.</li>
+        <li>Smile naturally for a few seconds.</li>
+        <li>Ensure your face is clearly visible.</li>
+        <li>Remove masks, sunglasses, or face coverings.</li>
+        <li>MP4 format only.</li>
+        <li>Maximum 20 MB.</li>
+    </ul>
+</div>
+
+<label>Upload Verification Video:</label>
+<input type="file"
+       name="verification_video"
+       accept=".mp4,video/mp4"
+       required>
+
+<br><br>
+
+
+    <button type="submit">Update Profile</button>
+
+</form>

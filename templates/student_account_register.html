@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Student Account Registration</title>
+</head>
+<body>
+
+<h1>Create Student Account</h1>
+
+<form action="/create-account" method="POST">
+
+<label>Roll Number</label><br>
+<input type="text" name="roll_no" required><br><br>
+
+<label>Gmail</label><br>
+<input type="email" name="email" required><br><br>
+
+<label>Password</label><br>
+<input type="password" id="password" name="password" required>
+<input type="checkbox" onclick="togglePassword()"> Show Password
+<br><br>
+
+<label>Confirm Password</label><br>
+<input type="password" id="confirm_password" name="confirm_password" required>
+<input type="checkbox" onclick="toggleConfirmPassword()"> Show Password
+<br><br>
+
+<button type="submit">Register</button>
+
+</form>
+
+<script>
+function togglePassword() {
+    var x = document.getElementById("password");
+    if (x.type === "password") {
+        x.type = "text";
+    } else {
+        x.type = "password";
+    }
+}
+
+function toggleConfirmPassword() {
+    var x = document.getElementById("confirm_password");
+    if (x.type === "password") {
+        x.type = "text";
+    } else {
+        x.type = "password";
+    }
+}
+</script>
+
+</body>
+</html>
